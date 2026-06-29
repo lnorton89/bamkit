@@ -1,0 +1,214 @@
+name: Beehive Extracts
+tagline: Purpose. Purity. Wonder.
+description: Premium cannabis extracts crafted with intent in Oregon. Beehive Extracts partners with passionate growers to deliver clean, consistent, small-batch concentrates with a dark, gold-forward visual system.
+founded: "2026"
+colors:
+  primary:
+    - name: Beehive Gold
+      hex: "#ffd000"
+      rgb: "255, 208, 0"
+      cmyk: "0, 18, 100, 0"
+      pantone: "109 C"
+      usage: Primary brand color, logo mask, active navigation, hero emphasis, icons, and primary calls to action.
+    - name: Honey Gold
+      hex: "#ffb800"
+      rgb: "255, 184, 0"
+      cmyk: "0, 28, 100, 0"
+      pantone: "7549 C"
+      usage: Button gradients, warm highlights, hover depth, and gold panel borders.
+    - name: Signal Gold
+      hex: "#ffd400"
+      rgb: "255, 212, 0"
+      cmyk: "0, 17, 100, 0"
+      pantone: "116 C"
+      usage: Footer hover states, small icons, and high-visibility accent details.
+  secondary:
+    - name: Extract Orange
+      hex: "#ff4500"
+      rgb: "255, 69, 0"
+      cmyk: "0, 73, 100, 0"
+      pantone: "1655 C"
+      usage: Secondary theme color, process-page emphasis, product chips, and energetic contrast against gold.
+    - name: Lab Amber
+      hex: "#d39a13"
+      rgb: "211, 154, 19"
+      cmyk: "0, 27, 91, 17"
+      pantone: "7550 C"
+      usage: Light-theme gold borders, social icon color, and restrained supporting accents.
+    - name: Aged Bronze
+      hex: "#7e5d19"
+      rgb: "126, 93, 25"
+      cmyk: "0, 26, 80, 51"
+      pantone: "7559 C"
+      usage: Dark-theme dividers, hex outlines, and subtle premium framing.
+  accent:
+    - name: Night Black
+      hex: "#050505"
+      rgb: "5, 5, 5"
+      cmyk: "0, 0, 0, 98"
+      pantone: "Black 6 C"
+      usage: Main dark background and premium visual foundation.
+    - name: Charcoal Panel
+      hex: "#11120d"
+      rgb: "17, 18, 13"
+      cmyk: "6, 0, 28, 93"
+      pantone: "Black 3 C"
+      usage: Dark cards, panels, and framed sections.
+    - name: Warm Paper
+      hex: "#f7f5ed"
+      rgb: "247, 245, 237"
+      cmyk: "0, 1, 4, 3"
+      pantone: "7499 C"
+      usage: Primary text on dark surfaces and warm high-contrast copy.
+    - name: Pollen Mist
+      hex: "#f5f5f0"
+      rgb: "245, 245, 240"
+      cmyk: "0, 0, 2, 4"
+      pantone: "663 C"
+      usage: Light theme page background.
+    - name: Soft Ash
+      hex: "#b8b5a8"
+      rgb: "184, 181, 168"
+      cmyk: "0, 2, 9, 28"
+      pantone: "7534 C"
+      usage: Muted body text for dark informational pages.
+typography:
+  display:
+    family: Space Grotesk
+    fallback: var(--font-inter), sans-serif
+    source: Google Fonts via next/font/google
+    url: https://fonts.google.com/specimen/Space+Grotesk
+    usage: Headlines, section titles, hero lockups, and premium editorial display copy.
+    weights:
+      - 500 Medium
+      - 600 SemiBold
+      - 700 Bold
+  mono:
+    family: Inter
+    fallback: Helvetica, Arial, sans-serif
+    source: Google Fonts via next/font/google
+    url: https://fonts.google.com/specimen/Inter
+    usage: Body copy, buttons, navigation, captions, overlines, and practical product UI text.
+    weights:
+      - 400 Regular
+      - 500 Medium
+      - 600 SemiBold
+      - 700 Bold
+      - 800 ExtraBold
+  scale:
+    - label: Hero
+      size: clamp(38px, 6.5vw, 104px)
+      weight: "700"
+      lh: "0.94"
+      tracking: "0"
+    - label: H1
+      size: 48px / 3rem
+      weight: "800"
+      lh: "1.1"
+      tracking: "0"
+    - label: H2
+      size: 40px / 2.5rem
+      weight: "700"
+      lh: "0.95"
+      tracking: "0"
+    - label: H3
+      size: 28px / 1.75rem
+      weight: "700"
+      lh: "1.1"
+      tracking: "0"
+    - label: Body
+      size: 16.5px / 1.03rem
+      weight: "400"
+      lh: "1.75"
+      tracking: "0"
+    - label: Small
+      size: 13px / 0.8125rem
+      weight: "400"
+      lh: "1.58"
+      tracking: "0"
+    - label: Nav
+      size: 11.5px / 0.72rem
+      weight: "900"
+      lh: "1.4"
+      tracking: "0.08em"
+logos:
+  - name: Header Logo
+    variant: header-mask
+    src: /uploads/brand/beehive-logo.png
+    bg: "#050505"
+    usage: Uses `/images/brand/logo.png` as a CSS mask in the header; render in Beehive Gold on dark navigation.
+  - name: Footer Logo
+    variant: footer-mask
+    src: /uploads/brand/beehive-logo-white.webp
+    bg: "#080907"
+    usage: Uses `/images/brand/logo-white.webp` as the footer mark; intended for dark footer surfaces.
+  - name: Light Background Logo
+    variant: black-logo
+    src: /uploads/brand/beehive-logo-black.webp
+    bg: "#f5f5f0"
+    usage: Uses `/images/brand/logo-black.webp` when the mark needs to sit on light or neutral backgrounds.
+  - name: Favicon
+    variant: favicon
+    src: /uploads/brand/beehive-favicon.svg
+    bg: "#0a0a0a"
+    usage: Uses `/favicon.svg`, a compact gold-on-black cannabis/extract mark for browser chrome.
+spacing:
+  - token: --page-gutter
+    value: 21px
+    px: 21
+  - token: --space-2
+    value: 8px
+    px: 8
+  - token: --space-3
+    value: 12px
+    px: 12
+  - token: --space-4
+    value: 16px
+    px: 16
+  - token: --space-5
+    value: 20px
+    px: 20
+  - token: --space-6
+    value: 24px
+    px: 24
+  - token: --space-8
+    value: 32px
+    px: 32
+  - token: --space-12
+    value: 48px
+    px: 48
+  - token: --space-15
+    value: 60px
+    px: 60
+  - token: --space-18
+    value: 72px
+    px: 72
+  - token: --header-width
+    value: min(calc(100% - 42px), 1480px)
+    px: 1480
+  - token: --content-width
+    value: min(calc(100% - 96px), 1220px)
+    px: 1220
+voice:
+  personality:
+    - Premium
+    - Craft-driven
+    - Trustworthy
+    - Direct
+    - Pacific Northwest
+  tone:
+    formal: Beehive Extracts crafts premium cannabis extracts in Oregon with clean methods, small-batch discipline, and trusted grower relationships.
+    informal: No gimmicks. No shortcuts. Just honest, fire extracts from a crew that cares.
+    error: Something went wrong. Please check your details and try again.
+  dos:
+    - Lead with purpose, purity, wonder, and craft.
+    - Use concise, confident language around clean extraction and lab testing.
+    - Emphasize small-batch quality, trusted growers, and Oregon roots.
+    - Pair dark premium surfaces with gold emphasis for high-value moments.
+    - Keep product copy specific: potency, terpene profile, extraction method, and consistency.
+  donts:
+    - Do not make medical claims or imply guaranteed effects.
+    - Do not overuse slang when a product detail would be clearer.
+    - Do not dilute the gold-and-black identity with unrelated bright colors.
+    - Do not describe products as generic commodities.
+    - Do not hide age-gated cannabis context behind vague wellness language.
