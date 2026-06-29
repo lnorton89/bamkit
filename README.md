@@ -9,15 +9,15 @@ Bamkit reads brand settings from `config/brand.yml`, renders them as a browsable
 ## Project Structure
 
 ```text
-public/index.html        Vite HTML entry point
-src/app/                 React app shell and route-level UI
-src/lib/                 API client and brand utility functions
-src/types/               Shared TypeScript and MUI type declarations
-server/                  Local Express API for reading and writing YAML
-config/brand.yml         Brand settings source of truth
-config/project.yml       Project config (ports, default theme)
-uploads/                 Uploaded image assets referenced by YAML
-.planning/               GSD planning artifacts
+public/index.html            Vite HTML entry point
+src/app/                     React app shell and route-level UI
+src/lib/                     API client and brand utility functions
+src/types/                   Shared TypeScript and MUI type declarations
+server/                      Local Express API for reading and writing YAML
+config/example.brand.yml     Example brand settings — copy to brand.yml to start
+config/project.yml           Project config (ports, default theme)
+uploads/                     Uploaded image assets (gitignored)
+.planning/                   GSD planning artifacts
 ```
 
 ## Development
@@ -45,14 +45,15 @@ npm run lint       # Run ESLint
 npm run build      # Typecheck and build production assets
 ```
 
-## YAML Workflow
+## Setup
 
-- The frontend loads brand settings from `/api/settings`.
-- The API reads `config/brand.yml`.
-- Each brand kit section renders values with inline editing — click any field to edit.
-- Changes autosave to `config/brand.yml`.
-- Project settings (ports, default theme) are stored separately in `config/project.yml` and autosave independently.
-- Logo images can be uploaded from the Logos section. Uploads are stored in `uploads/` and referenced from YAML as `/uploads/...` paths.
+Copy the example brand settings to get started:
+
+```bash
+cp config/example.brand.yml config/brand.yml
+```
+
+Brand settings autosave to `config/brand.yml` (gitignored). Project settings (ports, default theme) are stored in `config/project.yml` and tracked in git.
 
 ## URL Navigation
 

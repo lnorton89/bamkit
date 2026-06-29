@@ -1,6 +1,6 @@
 import express from "express";
 import multer from "multer";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { access, mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import YAML from "yaml";
@@ -50,9 +50,17 @@ app.use("/uploads", express.static(uploadsPath));
 
 await mkdir(uploadsPath, { recursive: true });
 
+const examplePath = path.join(root, "config", "example.brand.yml");
+
 app.get("/api/settings", async (_req, res) => {
   try {
-    const yaml = await readFile(settingsPath, "utf8");
+    let target = settingsPath;
+    try {
+      await access(target);
+    } catch {
+      target = examplePath;
+    }
+    const yaml = await readFile(target, "utf8");
     res.json({ yaml, settings: YAML.parse(yaml) });
   } catch (error) {
     res.status(500).json({ error: error instanceof Error ? error.message : "Unable to read settings" });

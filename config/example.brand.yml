@@ -1,0 +1,184 @@
+name: Your Brand
+tagline: Your tagline here.
+description: A short description of your brand.
+founded: "2024"
+colors:
+  primary:
+    - name: Primary Color
+      hex: "#4f46e5"
+      rgb: "79, 70, 229"
+      cmyk: "65, 69, 0, 10"
+      pantone: "2736 C"
+      usage: Primary CTAs, links, key UI elements.
+    - name: Primary Hover
+      hex: "#4338ca"
+      rgb: "67, 56, 202"
+      cmyk: "67, 72, 0, 21"
+      pantone: "2090 C"
+      usage: Hover states, pressed buttons.
+    - name: Primary Light
+      hex: "#eef2ff"
+      rgb: "238, 242, 255"
+      cmyk: "7, 5, 0, 0"
+      pantone: "2706 C"
+      usage: Tinted backgrounds, highlights.
+  secondary:
+    - name: Slate 900
+      hex: "#0f172a"
+      rgb: "15, 23, 42"
+      cmyk: "64, 45, 0, 84"
+      pantone: "5395 C"
+      usage: Primary text, headings.
+    - name: Slate 600
+      hex: "#475569"
+      rgb: "71, 85, 105"
+      cmyk: "32, 19, 0, 59"
+      pantone: "7544 C"
+      usage: Secondary text, labels.
+    - name: Slate 200
+      hex: "#e2e8f0"
+      rgb: "226, 232, 240"
+      cmyk: "6, 3, 0, 6"
+      pantone: "649 C"
+      usage: Borders, dividers.
+  accent:
+    - name: Amber 400
+      hex: "#fbbf24"
+      rgb: "251, 191, 36"
+      cmyk: "0, 24, 86, 2"
+      pantone: "1225 C"
+      usage: Badges, alerts, highlights.
+    - name: Emerald 500
+      hex: "#10b981"
+      rgb: "16, 185, 129"
+      cmyk: "91, 0, 30, 27"
+      pantone: "3385 C"
+      usage: Success states, positive data.
+    - name: Rose 500
+      hex: "#f43f5e"
+      rgb: "244, 63, 94"
+      cmyk: "0, 74, 62, 4"
+      pantone: "1925 C"
+      usage: Errors, destructive actions.
+typography:
+  display:
+    family: Inter
+    fallback: system-ui, -apple-system, sans-serif
+    source: Google Fonts
+    url: https://fonts.google.com/specimen/Inter
+    usage: All headings, display text, UI labels.
+    weights:
+      - 400 Regular
+      - 500 Medium
+      - 600 SemiBold
+      - 700 Bold
+      - 800 ExtraBold
+  mono:
+    family: JetBrains Mono
+    fallback: ui-monospace, "Courier New", monospace
+    source: Google Fonts
+    url: https://fonts.google.com/specimen/JetBrains+Mono
+    usage: Code blocks, technical data, tokens.
+    weights:
+      - 400 Regular
+      - 500 Medium
+  scale:
+    - label: Display
+      size: 48px / 3rem
+      weight: "800"
+      lh: "1.1"
+      tracking: "-0.02em"
+    - label: H1
+      size: 36px / 2.25rem
+      weight: "700"
+      lh: "1.2"
+      tracking: "-0.01em"
+    - label: H2
+      size: 30px / 1.875rem
+      weight: "700"
+      lh: "1.25"
+      tracking: "-0.01em"
+    - label: H3
+      size: 24px / 1.5rem
+      weight: "600"
+      lh: "1.3"
+      tracking: "0"
+    - label: Body LG
+      size: 18px / 1.125rem
+      weight: "400"
+      lh: "1.7"
+      tracking: "0"
+    - label: Body
+      size: 16px / 1rem
+      weight: "400"
+      lh: "1.6"
+      tracking: "0"
+    - label: Small
+      size: 14px / 0.875rem
+      weight: "400"
+      lh: "1.5"
+      tracking: "0.01em"
+    - label: Caption
+      size: 12px / 0.75rem
+      weight: "500"
+      lh: "1.4"
+      tracking: "0.04em"
+logos:
+  - name: Primary Logo
+    variant: full
+    src: /uploads/logo.png
+    bg: "#ffffff"
+    usage: Default logo for light backgrounds.
+  - name: Dark Logo
+    variant: dark
+    src: /uploads/logo-dark.png
+    bg: "#0f172a"
+    usage: Logo for dark backgrounds.
+spacing:
+  - token: --space-1
+    value: 4px
+    px: 4
+  - token: --space-2
+    value: 8px
+    px: 8
+  - token: --space-3
+    value: 12px
+    px: 12
+  - token: --space-4
+    value: 16px
+    px: 16
+  - token: --space-6
+    value: 24px
+    px: 24
+  - token: --space-8
+    value: 32px
+    px: 32
+  - token: --space-12
+    value: 48px
+    px: 48
+  - token: --space-16
+    value: 64px
+    px: 64
+  - token: --space-24
+    value: 96px
+    px: 96
+voice:
+  personality:
+    - Direct
+    - Knowledgeable
+    - Approachable
+    - No-nonsense
+  tone:
+    formal: We help teams ship faster. Our platform handles the complexity so you don't have to.
+    informal: Ship faster. We handle the hard parts.
+    error: Something went wrong. Check your config and try again.
+  dos:
+    - Use plain language; avoid corporate-speak.
+    - Be specific with numbers and facts.
+    - Lead with the benefit, not the feature.
+    - Use active voice by default.
+  donts:
+    - Don't use jargon, buzzwords, or empty superlatives.
+    - Don't pad copy — cut to the point.
+    - Don't use passive voice when active is possible.
+    - Don't over-promise without proof.
